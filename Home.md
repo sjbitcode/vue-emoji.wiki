@@ -1,1 +1,1 @@
-# vue-emoji project wiki
+## vue-emoji project wiki
