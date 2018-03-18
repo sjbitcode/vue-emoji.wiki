@@ -14,3 +14,5 @@ One way to handle this is to use Vuex to store the state of the Vue app. Data th
 * requests `/stats`
 * requests `/categories`
 
+From the above lists, we can see that there are duplicate requests such as `/stats` and `/categories`. The other two endpoints, `/homepage?flat=true` and `/emoji?q=smile&limit=2` are called for fetching initial data to display, so we would want to store that data too since it will be needed anytime the corresponding view is accessed.
+
