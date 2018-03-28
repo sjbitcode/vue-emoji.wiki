@@ -11,7 +11,7 @@
 
 ### Docker compose set up
 
-**docker-compose.yml file**
+**docker-compose file**
 
 With development, use the docker-compose.yml file.
 
@@ -35,11 +35,11 @@ _Postgres settings_
 * `POSTGRES_PORT`
 * `POSTGRES_HOST`
 
-**There are only two services**
+**There are two services**
 1. postgres
 2. app (running on localhost:8000)
 
-**There is only one volume**
+**There is one volume**
 * pgdata
 
 
