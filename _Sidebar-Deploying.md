@@ -1,1 +1,0 @@
-Deploying info & running project in dev, staging and production environments!
